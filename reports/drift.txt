@@ -1,0 +1,26 @@
+PSI over 24 features (reference n=115,920, current n=18,780)
+feature                               PSI  band           ref mean   cur mean
+dow_cos                           11.9515  significant      0.0315    -0.2225
+dow_sin                           11.5540  significant      0.1652    -0.9749
+user_n_impressions_log             1.1854  significant      2.9153     4.3136
+user_ctr                           0.3681  significant      0.0425     0.0319
+user_n_clicks_log                  0.2614  significant      0.9831     1.1187
+item_impressions_log               0.1790  moderate         3.9585     4.3516
+user_hours_since_last_click        0.1707  moderate      1982.8225  2192.2372
+item_age_hours_log                 0.1385  moderate         2.8937     3.2818
+is_cold_item                       0.1165  moderate         0.3665     0.2130
+item_clicks_log                    0.0771  stable           0.6028     0.7593
+user_recency_mass                  0.0655  stable           0.7061     0.6016
+item_ctr_smoothed                  0.0527  stable           0.0146     0.0147
+item_ctr_logit                     0.0527  stable          -4.2524    -4.2480
+item_abstract_len                  0.0406  stable          19.6513    19.4220
+is_cold_user                       0.0281  stable           0.6329     0.5506
+hour_sin                           0.0196  stable           0.0035     0.0437
+hour_cos                           0.0148  stable           0.0089     0.0027
+item_title_len                     0.0143  stable           8.4450     8.5456
+item_subcategory_id                0.0106  stable          12.0014    11.8722
+item_category_id                   0.0049  stable           4.4085     4.4316
+user_item_cos                      0.0036  stable           0.2271     0.2173
+cat_affinity                       0.0021  stable           0.1104     0.1067
+cat_affinity_logit                 0.0020  stable         -10.4084   -10.4901
+subcat_affinity                    0.0000  stable           0.0408     0.0384

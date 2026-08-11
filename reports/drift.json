@@ -1,0 +1,277 @@
+{
+  "drift": {
+    "n_reference": 115920,
+    "n_current": 18780,
+    "features": [
+      {
+        "feature": "user_n_clicks_log",
+        "psi": 0.26143111985449147,
+        "band": "significant",
+        "ref_mean": 0.983071236979805,
+        "cur_mean": 1.118688543764547,
+        "ref_std": 0.667295372181781,
+        "cur_std": 0.7618984566161047
+      },
+      {
+        "feature": "user_n_impressions_log",
+        "psi": 1.1853568446350027,
+        "band": "significant",
+        "ref_mean": 2.915310557831395,
+        "cur_mean": 4.313570300103249,
+        "ref_std": 1.761534072221666,
+        "cur_std": 0.9048035675438514
+      },
+      {
+        "feature": "user_ctr",
+        "psi": 0.3680850596687067,
+        "band": "significant",
+        "ref_mean": 0.04250609562942775,
+        "cur_mean": 0.03190511343375848,
+        "ref_std": 0.05512848784400681,
+        "cur_std": 0.031256713478239995
+      },
+      {
+        "feature": "user_recency_mass",
+        "psi": 0.06551502607375667,
+        "band": "stable",
+        "ref_mean": 0.7060641560258744,
+        "cur_mean": 0.6015688707780279,
+        "ref_std": 0.5229225665098721,
+        "cur_std": 0.47612163195344337
+      },
+      {
+        "feature": "user_hours_since_last_click",
+        "psi": 0.17071563677514656,
+        "band": "moderate",
+        "ref_mean": 1982.8225435608608,
+        "cur_mean": 2192.2372425728267,
+        "ref_std": 3622.6892914194427,
+        "cur_std": 3730.2381951984466
+      },
+      {
+        "feature": "is_cold_user",
+        "psi": 0.028087278041981287,
+        "band": "stable",
+        "ref_mean": 0.6328502415458938,
+        "cur_mean": 0.5505857294994675,
+        "ref_std": 0.48202781384604526,
+        "cur_std": 0.49743450219200386
+      },
+      {
+        "feature": "cat_affinity",
+        "psi": 0.002088894858918261,
+        "band": "stable",
+        "ref_mean": 0.11036205890943894,
+        "cur_mean": 0.10672204388331333,
+        "ref_std": 0.26108999041591824,
+        "cur_std": 0.25844689114775643
+      },
+      {
+        "feature": "subcat_affinity",
+        "psi": 0.0,
+        "band": "stable",
+        "ref_mean": 0.04079583177611031,
+        "cur_mean": 0.038354813402342085,
+        "ref_std": 0.1624592453988881,
+        "cur_std": 0.15807571322233616
+      },
+      {
+        "feature": "cat_affinity_logit",
+        "psi": 0.0020186881805969547,
+        "band": "stable",
+        "ref_mean": -10.408361116810097,
+        "cur_mean": -10.490114809218616,
+        "ref_std": 7.426607761531211,
+        "cur_std": 7.355116502231056
+      },
+      {
+        "feature": "user_item_cos",
+        "psi": 0.0035519547531511486,
+        "band": "stable",
+        "ref_mean": 0.22710730664894405,
+        "cur_mean": 0.2172983121130435,
+        "ref_std": 0.25208776702539626,
+        "cur_std": 0.24897987737977506
+      },
+      {
+        "feature": "item_ctr_smoothed",
+        "psi": 0.05270955298361805,
+        "band": "stable",
+        "ref_mean": 0.014561368091977693,
+        "cur_mean": 0.014738400031403857,
+        "ref_std": 0.00428898969413241,
+        "cur_std": 0.004641724465540054
+      },
+      {
+        "feature": "item_ctr_logit",
+        "psi": 0.05270955298361805,
+        "band": "stable",
+        "ref_mean": -4.252355190186027,
+        "cur_mean": -4.247993531724769,
+        "ref_std": 0.2721037145336832,
+        "cur_std": 0.30333214080343457
+      },
+      {
+        "feature": "item_impressions_log",
+        "psi": 0.17899206842510007,
+        "band": "moderate",
+        "ref_mean": 3.9585249515701526,
+        "cur_mean": 4.351562291123488,
+        "ref_std": 1.1276639380594993,
+        "cur_std": 0.8867723375692789
+      },
+      {
+        "feature": "item_clicks_log",
+        "psi": 0.0771244069544117,
+        "band": "stable",
+        "ref_mean": 0.6027942718165425,
+        "cur_mean": 0.7592721476976356,
+        "ref_std": 0.5932574084876951,
+        "cur_std": 0.5917047519408174
+      },
+      {
+        "feature": "is_cold_item",
+        "psi": 0.1165495204801684,
+        "band": "moderate",
+        "ref_mean": 0.3665113871635611,
+        "cur_mean": 0.2130457933972311,
+        "ref_std": 0.48185141926013175,
+        "cur_std": 0.40945974565636545
+      },
+      {
+        "feature": "item_age_hours_log",
+        "psi": 0.13846420978183327,
+        "band": "moderate",
+        "ref_mean": 2.8937058769980544,
+        "cur_mean": 3.281775820791013,
+        "ref_std": 1.0748580502903446,
+        "cur_std": 0.9776498010243574
+      },
+      {
+        "feature": "item_title_len",
+        "psi": 0.014328256445019626,
+        "band": "stable",
+        "ref_mean": 8.445013802622498,
+        "cur_mean": 8.545580404685836,
+        "ref_std": 1.6760540959207404,
+        "cur_std": 1.7135677205736444
+      },
+      {
+        "feature": "item_abstract_len",
+        "psi": 0.04055378253489322,
+        "band": "stable",
+        "ref_mean": 19.65128536922015,
+        "cur_mean": 19.422044728434503,
+        "ref_std": 4.404677180003239,
+        "cur_std": 4.658125114077986
+      },
+      {
+        "feature": "hour_sin",
+        "psi": 0.01960702713364104,
+        "band": "stable",
+        "ref_mean": 0.0035337062565656972,
+        "cur_mean": 0.04368148895086675,
+        "ref_std": 0.707311003441129,
+        "cur_std": 0.7172052457783008
+      },
+      {
+        "feature": "hour_cos",
+        "psi": 0.014799791553399123,
+        "band": "stable",
+        "ref_mean": 0.008852291675965804,
+        "cur_mean": 0.0026867830745491007,
+        "ref_std": 0.7068382374975202,
+        "cur_std": 0.6954864090482596
+      },
+      {
+        "feature": "dow_sin",
+        "psi": 11.554005342896026,
+        "band": "significant",
+        "ref_mean": 0.1652092724586043,
+        "cur_mean": -0.9749279022216797,
+        "ref_std": 0.6308682446115486,
+        "cur_std": 0.0
+      },
+      {
+        "feature": "dow_cos",
+        "psi": 11.9514690516753,
+        "band": "significant",
+        "ref_mean": 0.0314701850930315,
+        "cur_mean": -0.22252093255519867,
+        "ref_std": 0.7574435769471339,
+        "cur_std": 0.0
+      },
+      {
+        "feature": "item_category_id",
+        "psi": 0.004908010370778798,
+        "band": "stable",
+        "ref_mean": 4.408523119392685,
+        "cur_mean": 4.4315761448349305,
+        "ref_std": 2.0019744807524886,
+        "cur_std": 1.9647462060562972
+      },
+      {
+        "feature": "item_subcategory_id",
+        "psi": 0.010588948971859649,
+        "band": "stable",
+        "ref_mean": 12.001423395445135,
+        "cur_mean": 11.872151224707135,
+        "ref_std": 6.633806675176859,
+        "cur_std": 6.620578316625116
+      }
+    ],
+    "n_significant": 5,
+    "n_moderate": 4
+  },
+  "score_psi": 0.0005264273030679309,
+  "calibration_train": {
+    "brier": 0.0039850569427438655,
+    "reliability": 6.508621232669754e-07,
+    "resolution": 0.0027953686200378075,
+    "uncertainty": 0.013930765595463138,
+    "ece": 0.0005941197011887433,
+    "mce": 0.0023039663479127725,
+    "mean_predicted": 0.014417358970742401,
+    "observed_rate": 0.014130434782608696
+  },
+  "calibration_dev": {
+    "brier": 0.006081379173578614,
+    "reliability": 8.860559854501508e-06,
+    "resolution": 0.0020816505447868432,
+    "uncertainty": 0.012045133891559801,
+    "ece": 0.0011939120857496273,
+    "mce": 0.011341808203828296,
+    "mean_predicted": 0.011875494208093288,
+    "observed_rate": 0.012193823216187434,
+    "bins": [
+      {
+        "lower": 0.0003704772774951946,
+        "upper": 0.00037231649299129094,
+        "count": 1,
+        "mean_predicted": 0.0003704772774951946,
+        "observed_rate": 0.0
+      },
+      {
+        "lower": 0.00037231649299129094,
+        "upper": 0.0007691589257477347,
+        "count": 16275,
+        "mean_predicted": 0.0003881513670172974,
+        "observed_rate": 0.0
+      },
+      {
+        "lower": 0.0007691589257477347,
+        "upper": 0.005911043743990995,
+        "count": 1252,
+        "mean_predicted": 0.0015209194278761676,
+        "observed_rate": 0.0
+      },
+      {
+        "lower": 0.005911043743990995,
+        "upper": 0.9743156598430007,
+        "count": 1252,
+        "mean_predicted": 0.1715655400389832,
+        "observed_rate": 0.1829073482428115
+      }
+    ]
+  }
+}

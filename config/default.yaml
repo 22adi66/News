@@ -1,0 +1,38 @@
+variant: synthetic
+seed: 17
+
+features:
+  affinity_halflife_hours: 72.0
+  ctr_smoothing_alpha: 200.0
+  ctr_prior: 0.04
+  cold_item_impressions: 50
+  cold_user_clicks: 3
+
+spark:
+  app_name: feedrank-features
+  master: "local[*]"
+  driver_memory: 4g
+  shuffle_partitions: 16
+  stats_bucket_seconds: 3600
+
+retrieval:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  embed_batch_size: 256
+  hnsw_m: 32
+  hnsw_ef_construction: 200
+  hnsw_ef_search: 128
+  top_k: 200
+
+ranking:
+  model: lightgbm
+  num_leaves: 63
+  learning_rate: 0.05
+  n_estimators: 600
+
+serving:
+  host: 127.0.0.1
+  port: 8000
+  redis_url: "redis://localhost:6379/0"
+  allow_local_store: true
+  candidate_k: 200
+  return_k: 10

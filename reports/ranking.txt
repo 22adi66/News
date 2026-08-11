@@ -1,0 +1,19 @@
+# Ranking report -- synthetic / lightgbm
+
+grouped AUC 0.9820 | MRR 0.8909 | nDCG@5 0.9118 | nDCG@10 0.9164 (201/939 impressions scored, 18780 rows)
+
+Baselines (identical grouped protocol):
+  random       grouped AUC 0.4949 | nDCG@10 0.2284
+  popularity   grouped AUC 0.5191 | nDCG@10 0.2504
+
+Brier skill on dev: raw +0.4958 -> calibrated +0.4951
+
+Brier 0.00608 (skill vs base rate +0.4951) | ECE 0.0012 | MCE 0.0113
+mean predicted 0.0119 vs observed 0.0122
+reliability 0.000009 | resolution 0.002082 | uncertainty 0.012045
+
+               bin         n   predicted   observed
+[0.0004,0.0004)         1      0.0004     0.0000
+[0.0004,0.0008)    16,275      0.0004     0.0000
+[0.0008,0.0059)     1,252      0.0015     0.0000
+[0.0059,0.9743)     1,252      0.1716     0.1829

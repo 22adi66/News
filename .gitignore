@@ -1,0 +1,37 @@
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Data & artifacts (regenerate with `make data` / `make train`).
+# The leading slashes matter: a bare `data/` also matches the source package
+# src/feedrank/data/ and silently drops it from the repo.
+/data/
+/artifacts/
+*.parquet
+*.faiss
+*.onnx
+*.log
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Reports are committed -- they hold the numbers the README cites.
+/reports/scratch/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

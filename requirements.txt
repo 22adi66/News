@@ -1,0 +1,29 @@
+# Core data / compute
+pyspark==4.0.4
+pyarrow>=17.0.0
+pandas>=2.2
+numpy>=1.26,<3
+scipy>=1.11
+pyyaml>=6.0
+tqdm>=4.66
+requests>=2.31
+
+# Retrieval
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+torch>=2.4
+
+# Ranking
+lightgbm>=4.3
+scikit-learn>=1.4
+
+# Serving
+fastapi>=0.115
+uvicorn[standard]>=0.30
+redis>=5.0
+onnx>=1.16
+onnxruntime>=1.18
+skl2onnx>=1.17
+onnxmltools>=1.12
+pydantic>=2.7
+httpx>=0.27

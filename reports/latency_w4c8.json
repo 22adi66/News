@@ -1,0 +1,61 @@
+{
+  "url": "http://127.0.0.1:8000/rank",
+  "label": "w4c8",
+  "service": {
+    "status": "ok",
+    "ranker": "lightgbm",
+    "runtime": "native",
+    "store": "local",
+    "index": "faiss-hnsw",
+    "n_items": 900,
+    "spec_hash": "ae5167968a6994eb"
+  },
+  "server_workers": 4,
+  "requests_measured": 2000,
+  "requests_warmup": 200,
+  "concurrency": 8,
+  "candidates_per_request": 200,
+  "errors": 0,
+  "wall_seconds": 15.86,
+  "throughput_rps": 138.7,
+  "client_latency_ms": {
+    "count": 2000,
+    "mean_ms": 59.3448545501451,
+    "p50_ms": 55.16249999345746,
+    "p90_ms": 82.92260000598617,
+    "p95_ms": 105.80279999703635,
+    "p99_ms": 141.3641999970423,
+    "p999_ms": 172.01710000517778,
+    "max_ms": 193.4163000114495
+  },
+  "server_stages_ms": {
+    "features": {
+      "mean_ms": 16.337,
+      "p99_ms": 31.345
+    },
+    "item_state": {
+      "mean_ms": 1.879,
+      "p99_ms": 2.927
+    },
+    "retrieval": {
+      "mean_ms": 0.046,
+      "p99_ms": 0.071
+    },
+    "score": {
+      "mean_ms": 1.687,
+      "p99_ms": 6.97
+    },
+    "sort": {
+      "mean_ms": 0.224,
+      "p99_ms": 2.82
+    },
+    "total": {
+      "mean_ms": 20.534,
+      "p99_ms": 37.011
+    },
+    "user_state": {
+      "mean_ms": 0.065,
+      "p99_ms": 0.111
+    }
+  }
+}

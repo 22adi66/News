@@ -1,0 +1,144 @@
+{
+  "variant": "synthetic",
+  "model": "lightgbm",
+  "spec_hash": "ae5167968a6994eb",
+  "metrics": {
+    "model": {
+      "grouped_auc": 0.9820342730790493,
+      "pooled_auc": 0.9936860005192814,
+      "mrr": 0.8908789386401327,
+      "ndcg_at_5": 0.9118063600511038,
+      "ndcg_at_10": 0.9164373143348561,
+      "n_impressions": 939,
+      "n_rows": 18780,
+      "n_scored_impressions": 201
+    },
+    "baselines": {
+      "random": {
+        "grouped_auc": 0.49491662773165473,
+        "pooled_auc": 0.5036334391747617,
+        "mrr": 0.18756357963360876,
+        "ndcg_at_5": 0.15572929209209638,
+        "ndcg_at_10": 0.22843142709036762,
+        "n_impressions": 939,
+        "n_rows": 18780,
+        "n_scored_impressions": 201
+      },
+      "popularity": {
+        "grouped_auc": 0.5191222251316517,
+        "pooled_auc": 0.5240987962136248,
+        "mrr": 0.20741337336630994,
+        "ndcg_at_5": 0.1592151803804265,
+        "ndcg_at_10": 0.25038262623315216,
+        "n_impressions": 939,
+        "n_rows": 18780,
+        "n_scored_impressions": 201
+      }
+    },
+    "train_seconds": 3.53,
+    "n_fit_rows": 98520,
+    "n_valid_rows": 17400,
+    "n_dev_rows": 18780,
+    "feature_importance_gain": {
+      "subcat_affinity": 45310.23293721676,
+      "user_item_cos": 25009.725351333618,
+      "cat_affinity": 11267.874077558517,
+      "is_cold_user": 2321.350638628006,
+      "user_hours_since_last_click": 2217.4013051986694,
+      "user_recency_mass": 2130.2426599264145,
+      "user_n_clicks_log": 1855.2989090681076,
+      "item_age_hours_log": 1854.176387667656,
+      "item_ctr_smoothed": 1561.4696578979492,
+      "item_impressions_log": 1531.0969290733337,
+      "hour_sin": 1492.7288057804108,
+      "hour_cos": 1192.8666985034943,
+      "item_abstract_len": 1062.508248448372,
+      "user_ctr": 960.808243393898,
+      "item_ctr_logit": 707.7114721536636,
+      "cat_affinity_logit": 575.063375711441,
+      "item_title_len": 548.358802318573,
+      "user_n_impressions_log": 469.63406586647034,
+      "item_subcategory_id": 413.2181601524353,
+      "dow_cos": 375.242106795311,
+      "dow_sin": 314.53356981277466,
+      "item_clicks_log": 212.91770148277283,
+      "item_category_id": 36.48465967178345,
+      "is_cold_item": 7.899740219116211
+    }
+  },
+  "calibrator": {
+    "a": 1.1274169632938567,
+    "b": 0.2302389561447923
+  },
+  "calibration_dev": {
+    "brier": 0.006081379173578614,
+    "reliability": 8.860559854501508e-06,
+    "resolution": 0.0020816505447868432,
+    "uncertainty": 0.012045133891559801,
+    "ece": 0.0011939120857496273,
+    "mce": 0.011341808203828296,
+    "mean_predicted": 0.011875494208093288,
+    "observed_rate": 0.012193823216187434
+  },
+  "calibration_dev_raw": {
+    "brier": 0.006073434631091152,
+    "reliability": 1.840037007530763e-05,
+    "resolution": 0.0020816505447868432,
+    "uncertainty": 0.012045133891559801,
+    "ece": 0.001912149959609379,
+    "mce": 0.016186777502189997,
+    "mean_predicted": 0.011947736175504814,
+    "observed_rate": 0.012193823216187434
+  },
+  "calibration_bins": [
+    {
+      "lower": 0.0003704772774951946,
+      "upper": 0.00037231649299129094,
+      "count": 1,
+      "mean_predicted": 0.0003704772774951946,
+      "observed_rate": 0.0
+    },
+    {
+      "lower": 0.00037231649299129094,
+      "upper": 0.0007691589257477347,
+      "count": 16275,
+      "mean_predicted": 0.0003881513670172974,
+      "observed_rate": 0.0
+    },
+    {
+      "lower": 0.0007691589257477347,
+      "upper": 0.005911043743990995,
+      "count": 1252,
+      "mean_predicted": 0.0015209194278761676,
+      "observed_rate": 0.0
+    },
+    {
+      "lower": 0.005911043743990995,
+      "upper": 0.9743156598430007,
+      "count": 1252,
+      "mean_predicted": 0.1715655400389832,
+      "observed_rate": 0.1829073482428115
+    }
+  ],
+  "onnx_export": {
+    "ok": false,
+    "reason": "ONNX output diverges from native by 0.15 (> 0.0001) on 12/4096 rows (0.293%); keeping native",
+    "max_abs_diff": 0.14990952715530736,
+    "n_checked": 4096,
+    "diff_percentiles": {
+      "p50": 1.8587116618409838e-08,
+      "p90": 3.1603631125607344e-08,
+      "p99": 7.792002912648164e-08,
+      "p99.9": 0.12312065638296062
+    },
+    "n_exceeding": 12,
+    "frac_exceeding": 0.0029296875
+  },
+  "feature_params": {
+    "affinity_halflife_hours": 72.0,
+    "cold_item_impressions": 50,
+    "cold_user_clicks": 3,
+    "ctr_prior": 0.01413,
+    "ctr_smoothing_alpha": 200.0
+  }
+}

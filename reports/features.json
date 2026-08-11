@@ -1,0 +1,21 @@
+{
+  "variant": "synthetic",
+  "t_ref": 1573862353.0,
+  "snapshot_ts": 1573858800.0,
+  "cut_bucket": 437183,
+  "bucket_seconds": 3600,
+  "spec_hash": "ae5167968a6994eb",
+  "feature_params": {
+    "affinity_halflife_hours": 72.0,
+    "cold_item_impressions": 50,
+    "cold_user_clicks": 3,
+    "ctr_prior": 0.01413,
+    "ctr_smoothing_alpha": 200.0
+  },
+  "n_users": 1455,
+  "n_items": 900,
+  "n_impressions": 6735,
+  "n_news": 900,
+  "elapsed_seconds": 94.0,
+  "embeddings": true
+}

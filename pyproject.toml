@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feedrank"
+version = "0.1.0"
+description = "Two-stage lock-screen news feed recommender on MIND: point-in-time Spark features, FAISS retrieval, DCNv2 ranking, FastAPI serving with offline/online parity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+markers = [
+    "slow: requires Spark or a trained model artifact",
+]

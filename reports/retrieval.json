@@ -1,0 +1,13 @@
+{
+  "variant": "synthetic",
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "n_items": 900,
+  "dim": 384,
+  "encode_seconds": 22.36,
+  "index_backend": "faiss-hnsw",
+  "index_build_seconds": 0.13,
+  "hnsw_m": 32,
+  "hnsw_ef_construction": 200,
+  "hnsw_ef_search": 128,
+  "recall_at_200": 0.90657
+}
